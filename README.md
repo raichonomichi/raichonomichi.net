@@ -27,7 +27,7 @@ bundle exec jekyll serve
 
 | 公開ページ | 編集するファイル | 内容 |
 | --- | --- | --- |
-| トップ | [index.html](index.html) | 紹介文、挿絵、活動のアイデア |
+| トップ | [index.html](index.html) | 紹介文、挿絵、プロジェクト一覧、地域ガイド、活動のアイデア |
 | プロジェクト一覧 | [_data/projects.yml](_data/projects.yml) | 公開した制作物。案内文と表示形式は [projects.html](projects.html) で編集 |
 | [信州のIT・デザインイベントとコミュニティ](https://raichonomichi.net/guides/shinshu-tech-links/) | [リンク集のページ](shinshu-tech-links/index.html)・[掲載データ](_data/shinshu_tech_links/communities.yml) | 地域別の団体・告知元、最終更新日 |
 | この活動について | [about.md](about.md) | 活動の目的・地域、名前の由来、運営と参加について |
@@ -36,16 +36,19 @@ bundle exec jekyll serve
 
 ### 作品を1件追加する
 
-このサイト内で公開する作品は、このリポジトリにページを追加し、`_data/projects.yml` に次の形式で登録します。作品は上から記載順に表示されます。
+作品を `_data/projects.yml` に次の形式で登録すると、トップとプロジェクト一覧に記載順で表示されます。このサイト内で公開する作品は、このリポジトリにページも追加します。
 
 ```yaml
 - name: "作品名"
+  summary: "トップに表示する短い紹介文です。"
   description: "誰が何に使える作品かを一文で紹介します。"
   site_url: "/example/"
   repo_url: "https://github.com/raichonomichi/raichonomichi.net/tree/main/example"
 ```
 
-`site_url`（公開サイト）と `repo_url`（ソースコード）は、どちらか一方だけでも掲載できます。使わない方は行ごと省略してください。最初の作品を登録すると初回案内が一覧に切り替わり、`[]` に戻すと再び案内が表示されます。
+`summary` は任意です。省略するとトップにも `description` が表示されます。
+
+`site_url`（公開サイト）と `repo_url`（ソースコード）は、どちらか一方だけでも掲載できます。トップでは公開サイトを優先し、公開サイトがない場合はソースコードにリンクします。`[]` に戻すとトップのプロジェクト欄が非表示になり、プロジェクト一覧ページには初回案内が表示されます。
 
 ### 信州のリンク集を更新する
 
