@@ -148,7 +148,7 @@ a:hover { color: #587242; }
 .profile-heading p { color: var(--moss); font-size: .9rem; }
 
 .home-guide-groups { display: grid; gap: 1.6rem; }
-.home-guide-groups h3 {
+.home-guide-groups h3, .project-list h3 {
   margin: 0;
   padding-bottom: .4rem;
   border-bottom: 2px solid var(--moss);
@@ -184,6 +184,7 @@ a:hover { color: #587242; }
 }
 .project-note a { display: inline-block; margin-top: 1rem; }
 .project-list { padding: 0; margin: 0; list-style: none; }
+.project-list + .text-link { display: inline-block; margin-top: 1.5rem; }
 .project-list li { padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
 .project-list li + li { padding-top: 1.5rem; }
 .project-list p, .project-links { margin-top: .65rem; }
